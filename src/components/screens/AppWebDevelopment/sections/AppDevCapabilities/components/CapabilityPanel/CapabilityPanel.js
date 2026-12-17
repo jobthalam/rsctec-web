@@ -1,9 +1,8 @@
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
 import styles from "./CapabilityPanel.module.scss";
 
-export default function CapabilityPanel({ item, totalCount }) {
+export default function CapabilityPanel({ item }) {
   return (
     <div className={styles.detailPanel} role="tabpanel">
       <div className={styles.bgWatermark} aria-hidden="true">
@@ -27,19 +26,11 @@ export default function CapabilityPanel({ item, totalCount }) {
               className={styles.iconImg}
             />
           </div>
-          <span className={styles.stepPill}>
-            Capability {item.num} / 0{totalCount}
-          </span>
+          <span className={styles.stepPill}>{item.num}</span>
         </div>
 
         <h3 className={styles.detailTitle}>{item.title}</h3>
         <p className={styles.detailDesc}>{item.desc}</p>
-
-        <div className={styles.detailFooter}>
-          <Link href="/contact" className={styles.ctaLink}>
-            Discuss This Capability <i className="caseicon-long-arrow-right" />
-          </Link>
-        </div>
       </div>
     </div>
   );

@@ -1,6 +1,5 @@
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
 import Container from "@/components/ui/Container/Container";
 import SectionHeader from "@/components/common/SectionHeader/SectionHeader";
 import ExpandOnView from "@/components/common/ExpandOnView/ExpandOnView";
@@ -21,19 +20,11 @@ export default function AppDevOverview() {
               >
                 <Image
                   src={APP_DEV_OVERVIEW.mainImage}
-                  alt="Custom Application and Web Engineering"
+                  alt={APP_DEV_OVERVIEW.title}
                   width={480}
                   height={360}
                   className={styles.stackImg}
                 />
-                <div className={styles.statBadge}>
-                  <span className={styles.statTitle}>
-                    {APP_DEV_OVERVIEW.badgeTitle}
-                  </span>
-                  <span className={styles.statLabel}>
-                    {APP_DEV_OVERVIEW.badgeText}
-                  </span>
-                </div>
               </ExpandOnView>
 
               <div
@@ -43,7 +34,7 @@ export default function AppDevOverview() {
               >
                 <Image
                   src={APP_DEV_OVERVIEW.overlapImage}
-                  alt="Enterprise Software Security Architecture"
+                  alt={APP_DEV_OVERVIEW.title}
                   width={320}
                   height={240}
                   className={styles.stackImg}
@@ -54,38 +45,12 @@ export default function AppDevOverview() {
 
           <div className={styles.contentCol} data-aos="fade-left">
             <SectionHeader
-              subtitle={APP_DEV_OVERVIEW.eyebrow}
               title={APP_DEV_OVERVIEW.title}
               variant="light"
               alignment="left"
               className={styles.header}
             />
-
-            <div className={styles.paragraphs}>
-              {APP_DEV_OVERVIEW.paragraphs.map((text, idx) => (
-                <p key={idx} className={styles.paragraph}>
-                  {text}
-                </p>
-              ))}
-            </div>
-
-            <ul className={styles.highlights}>
-              {APP_DEV_OVERVIEW.highlights.map((item) => (
-                <li key={item} className={styles.highlightItem}>
-                  <span className={styles.checkIcon}>
-                    <i className="fas fa-check" />
-                  </span>
-                  <span className={styles.highlightText}>{item}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className={styles.btnRow}>
-              <Link href={APP_DEV_OVERVIEW.ctaHref} className={styles.primaryBtn}>
-                {APP_DEV_OVERVIEW.ctaLabel}{" "}
-                <i className="caseicon-long-arrow-right" />
-              </Link>
-            </div>
+            <p className={styles.paragraph}>{APP_DEV_OVERVIEW.paragraph}</p>
           </div>
         </div>
       </Container>

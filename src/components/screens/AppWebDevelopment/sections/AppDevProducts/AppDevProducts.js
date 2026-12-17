@@ -1,5 +1,4 @@
 import React from "react";
-import Link from "next/link";
 import Container from "@/components/ui/Container/Container";
 import SectionHeader from "@/components/common/SectionHeader/SectionHeader";
 import { APP_DEV_PRODUCTS } from "@/constants/appDevData";
@@ -10,10 +9,8 @@ export default function AppDevProducts() {
     <section id="projects" className={styles.section}>
       <Container className={styles.container}>
         <SectionHeader
-          subtitle={APP_DEV_PRODUCTS.eyebrow}
           title={APP_DEV_PRODUCTS.title}
-          description={APP_DEV_PRODUCTS.description}
-          variant="dark"
+          variant="light"
           alignment="left"
           className={styles.header}
         />
@@ -28,18 +25,10 @@ export default function AppDevProducts() {
             >
               <div className={styles.identityCol}>
                 <span className={styles.indexNum}>0{idx + 1}</span>
-                <div className={styles.titleBlock}>
-                  <span className={styles.tag}>{item.tag}</span>
-                  <h3 className={styles.rowTitle}>{item.title}</h3>
+                <div className={styles.iconBox}>
+                  <i className={item.icon} />
                 </div>
-              </div>
-
-              <p className={styles.rowDesc}>{item.desc}</p>
-
-              <div className={styles.actionCol}>
-                <Link href="/contact" className={styles.actionLink}>
-                  Request Demo <i className="caseicon-long-arrow-right" />
-                </Link>
+                <h3 className={styles.rowTitle}>{item.title}</h3>
               </div>
             </div>
           ))}

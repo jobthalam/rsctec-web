@@ -26,6 +26,10 @@
   position: relative;
 }
 
+.menuItemMega {
+  position: static;
+}
+
 .menuLink {
   display: flex;
   align-items: center;
@@ -68,8 +72,13 @@
   transition: transform $transition-fast;
 }
 
-.hasDropdown:hover .dropdownArrow {
+.hasDropdown:hover .dropdownArrow,
+.dropdownTriggerOpen .dropdownArrow {
   transform: rotate(180deg);
+  color: $primary;
+}
+
+.dropdownTriggerOpen .menuLink {
   color: $primary;
 }
 

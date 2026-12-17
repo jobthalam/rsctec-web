@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import styles from "./MobileNav.module.scss";
 import { NAVIGATION_LINKS, COMPANY_INFO } from "@/constants/constants";
 import Button from "@/components/ui/Button/Button";
+import MobileServicesSubmenu from "@/components/layout/MobileNav/components/MobileServicesSubmenu/MobileServicesSubmenu";
 
 export default function MobileNav({ isOpen, onClose }) {
   const [expandedIndex, setExpandedIndex] = useState(null);
@@ -91,26 +92,33 @@ export default function MobileNav({ isOpen, onClose }) {
                           ▾
                         </span>
                       </button>
-                      {isExpanded && (
-                        <ul className={styles.submenu}>
-                          {item.submenu.map((sub) => {
-                            const isSubActive = pathname === sub.href;
-                            return (
-                              <li key={sub.label} className={styles.submenuItem}>
-                                <Link
-                                  href={sub.href}
-                                  className={`${styles.submenuLink} ${
-                                    isSubActive ? styles.active : ""
-                                  }`}
-                                  onClick={onClose}
-                                >
-                                  {sub.label}
-                                </Link>
-                              </li>
-                            );
-                          })}
-                        </ul>
-                      )}
+                      {isExpanded &&
+                        (item.megaMenu ? (
+                          <MobileServicesSubmenu
+                            items={item.submenu}
+                            pathname={pathname}
+                            onNavigate={onClose}
+                          />
+                        ) : (
+                          <ul className={styles.submenu}>
+                            {item.submenu.map((sub) => {
+                              const isSubActive = pathname === sub.href;
+                              return (
+                                <li key={sub.label} className={styles.submenuItem}>
+                                  <Link
+                                    href={sub.href}
+                                    className={`${styles.submenuLink} ${
+                                      isSubActive ? styles.active : ""
+                                    }`}
+                                    onClick={onClose}
+                                  >
+                                    {sub.label}
+                                  </Link>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        ))}
                     </div>
                   ) : (
                     <Link

@@ -9,9 +9,7 @@ export default function AppDevProcess() {
     <section id="process" className={styles.section}>
       <Container className={styles.container}>
         <SectionHeader
-          subtitle={APP_DEV_PROCESS.eyebrow}
           title={APP_DEV_PROCESS.title}
-          description={APP_DEV_PROCESS.description}
           variant="light"
           alignment="center"
           className={styles.header}

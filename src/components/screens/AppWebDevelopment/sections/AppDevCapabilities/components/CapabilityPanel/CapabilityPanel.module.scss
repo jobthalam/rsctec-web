@@ -100,26 +100,3 @@
     font-size: $text-lg;
   }
 }
-
-.detailFooter {
-  padding-top: $space-sm;
-}
-
-.ctaLink {
-  display: inline-flex;
-  align-items: center;
-  gap: $space-sm;
-  font-family: var(--font-secondary), sans-serif;
-  font-size: $text-sm;
-  font-weight: 700;
-  color: $foreground-light;
-  padding: $space-md $space-xl;
-  background-image: $gradient-primary;
-  border-radius: $radius-lg;
-  transition: opacity $transition-fast, transform $transition-fast;
-
-  &:hover {
-    opacity: 0.94;
-    transform: translateY(-2px);
-  }
-}

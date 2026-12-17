@@ -1,0 +1,128 @@
+.submenuWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  padding-bottom: $space-md;
+}
+
+.categoryGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  margin-bottom: $space-xs;
+}
+
+.categoryTitle {
+  font-size: $text-xs;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $accent;
+  white-space: nowrap;
+}
+
+.categoryLine {
+  flex: 1;
+  height: 1px;
+  background-color: $border;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.itemCard {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-sm;
+  padding: $space-sm;
+  border-radius: $radius-lg;
+  background-color: rgba($surface-dark, 0.9);
+  border: 1px solid $border;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast;
+
+  &:hover,
+  &.itemCardActive {
+    background-color: rgba($surface-dark-highlight, 0.85);
+    border-color: rgba($primary, 0.5);
+
+    .itemTitle {
+      color: $accent;
+    }
+  }
+}
+
+.iconBox {
+  @include flexCenter;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: $radius-md;
+  background-color: rgba($primary, 0.14);
+  border: 1px solid rgba($primary, 0.3);
+  color: $accent;
+  font-size: $text-sm;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    box-shadow $transition-fast;
+
+  &.iconBoxActive {
+    background-image: $gradient-primary;
+    border-color: transparent;
+    color: $foreground-light;
+    box-shadow: $shadow-glow;
+  }
+}
+
+.itemContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.itemTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-xs;
+  flex-wrap: wrap;
+}
+
+.itemTitle {
+  font-size: $text-sm;
+  font-weight: 600;
+  color: $foreground-light;
+  line-height: 1.3;
+  transition: color $transition-fast;
+}
+
+.itemBadge {
+  font-size: $text-xs;
+  font-weight: 700;
+  color: $accent;
+  background-color: rgba($primary, 0.18);
+  border: 1px solid rgba($primary, 0.35);
+  border-radius: $radius-full;
+  padding: 0 $space-xs;
+  line-height: 1.4;
+}
+
+.itemDesc {
+  font-size: $text-xs;
+  color: $text-muted;
+  line-height: 1.4;
+  margin-top: $space-xs;
+}

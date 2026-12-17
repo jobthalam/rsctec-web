@@ -89,4 +89,5 @@ img {
   display: flex;
   flex-direction: column;
   overflow-x: clip;
+  isolation: isolate;
 }

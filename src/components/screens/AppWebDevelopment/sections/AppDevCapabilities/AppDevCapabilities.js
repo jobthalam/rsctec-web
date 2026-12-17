@@ -16,9 +16,7 @@ export default function AppDevCapabilities() {
     <section id="capabilities" className={styles.section}>
       <Container className={styles.container}>
         <SectionHeader
-          subtitle={APP_DEV_CAPABILITIES.eyebrow}
           title={APP_DEV_CAPABILITIES.title}
-          description={APP_DEV_CAPABILITIES.description}
           variant="dark"
           alignment="left"
           className={styles.header}
@@ -28,7 +26,7 @@ export default function AppDevCapabilities() {
           <div
             className={styles.tabList}
             role="tablist"
-            aria-label="Core Capabilities"
+            aria-label={APP_DEV_CAPABILITIES.title}
           >
             {APP_DEV_CAPABILITIES.items.map((item, idx) => {
               const isActive = idx === activeIndex;
@@ -52,11 +50,7 @@ export default function AppDevCapabilities() {
             })}
           </div>
 
-          <CapabilityPanel
-            key={activeItem.num}
-            item={activeItem}
-            totalCount={APP_DEV_CAPABILITIES.items.length}
-          />
+          <CapabilityPanel key={activeItem.num} item={activeItem} />
         </div>
       </Container>
     </section>

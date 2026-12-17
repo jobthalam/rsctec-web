@@ -4,6 +4,7 @@ import "../styles/caseicon.css";
 import "aos/dist/aos.css";
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
+import FloatingActions from "@/components/layout/FloatingActions/FloatingActions";
 import AOSProvider from "@/components/layout/AOSProvider/AOSProvider";
 import EnquiryModal from "@/components/common/EnquiryModal/EnquiryModal";
 import TrainingEnquiryModal from "@/components/common/TrainingEnquiryModal/TrainingEnquiryModal";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }) {
             <Header />
             <main className="main-content">{children}</main>
             <Footer />
+            <FloatingActions />
             <EnquiryModal />
             <TrainingEnquiryModal />
           </AOSProvider>
