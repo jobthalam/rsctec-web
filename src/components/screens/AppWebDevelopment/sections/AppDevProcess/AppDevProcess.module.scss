@@ -1,0 +1,122 @@
+.section {
+  background-color: $light-background;
+  padding: $space-xxxl 0;
+  position: relative;
+  overflow: hidden;
+
+  @include respond-above(md) {
+    padding: $space-huge 0;
+  }
+}
+
+.container {
+  padding: 0 $space-md;
+
+  @include respond-above(md) {
+    padding: 0 $space-xl;
+  }
+}
+
+.header {
+  margin-bottom: $space-xxl;
+}
+
+.timelineWrap {
+  position: relative;
+  padding-top: $space-md;
+}
+
+.trackLine {
+  position: absolute;
+  top: $space-lg;
+  bottom: $space-lg;
+  left: 27px;
+  width: 2px;
+  background-image: linear-gradient(180deg, $primary 0%, $secondary 100%);
+  opacity: 0.35;
+
+  @include respond-above(lg) {
+    top: 44px;
+    bottom: auto;
+    left: 12%;
+    right: 12%;
+    width: auto;
+    height: 2px;
+    background-image: linear-gradient(90deg, $primary 0%, $secondary 100%);
+  }
+}
+
+.stepsList {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-xl;
+
+  @include respond-above(lg) {
+    grid-template-columns: repeat(4, 1fr);
+    gap: $space-xl;
+  }
+}
+
+.stepItem {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: $space-lg;
+  align-items: start;
+
+  @include respond-above(lg) {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+    padding-right: $space-md;
+    border-right: 1px solid rgba($foreground, 0.08);
+
+    &:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+  }
+}
+
+.nodeRow {
+  display: flex;
+  align-items: center;
+}
+
+.stepNode {
+  @include flexCenter;
+  width: 56px;
+  height: 56px;
+  border-radius: $radius-full;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-lg;
+  font-weight: 800;
+  box-shadow: $shadow-glow;
+  border: 4px solid $light-background;
+  flex-shrink: 0;
+}
+
+.stepBody {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.stepTitle {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-xl;
+  font-weight: 700;
+  color: $foreground;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.stepDesc {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  line-height: 1.7;
+  color: rgba($foreground, 0.74);
+  margin: 0;
+}

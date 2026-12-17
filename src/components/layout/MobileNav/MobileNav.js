@@ -94,7 +94,7 @@ export default function MobileNav({ isOpen, onClose }) {
                       {isExpanded && (
                         <ul className={styles.submenu}>
                           {item.submenu.map((sub) => {
-                            const isSubActive = isLinkActive(sub.href);
+                            const isSubActive = pathname === sub.href;
                             return (
                               <li key={sub.label} className={styles.submenuItem}>
                                 <Link

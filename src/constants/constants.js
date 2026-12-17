@@ -56,6 +56,10 @@ export const NAVIGATION_LINKS = [
         href: "/services#standards",
         // description: "Global & Regional Cross-Border Privacy Compliance",
       },
+      {
+        label: "Application & Web Development",
+        href: "/services/application-web-development",
+      },
     ],
   },
   { label: "Solutions", href: "/solutions" },
@@ -67,6 +71,10 @@ export const FOOTER_SERVICES_LINKS = [
   { label: "Advisory & Technical Services", href: "/services" },
   { label: "DPDP Act Compliance", href: "/dpdpa-compliance" },
   { label: "ISO/IEC 27001 · 27701 · 42001", href: "/services#standards" },
+  {
+    label: "Application & Web Development",
+    href: "/services/application-web-development",
+  },
   { label: "Qualys", href: "/solutions#qualys" },
   { label: "OpenText", href: "/solutions#opentext" },
   { label: "Securely Share", href: "/solutions#securely-share" },
@@ -272,8 +280,8 @@ export const HOME_SOLUTIONS_TABS = {
           name: "Data Privacy & Compliance Advisory",
           desc: "Gap assessments, privacy programme design, consent and breach readiness",
           href: "/services#advisory",
-          icon: "/images/cyberguard/encryption-min-70x70.png",
-          bgIcon: "/images/cyberguard/encryption.png",
+          icon: "/images/cyberguard/monitoring-min-70x70.png",
+          bgIcon: "/images/cyberguard/monitoring.png",
         },
         {
           name: "AI Governance Advisory",

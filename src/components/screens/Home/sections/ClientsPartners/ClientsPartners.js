@@ -28,7 +28,7 @@ export default function ClientsPartners() {
               </h3>
             </div>
           </div>
-          <MarqueeRow items={PARTNER_LOGOS} reverse />
+          <MarqueeRow items={PARTNER_LOGOS} />
         </div>
       </div>
     </section>

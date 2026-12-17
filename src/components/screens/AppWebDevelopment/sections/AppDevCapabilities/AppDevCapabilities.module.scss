@@ -1,0 +1,105 @@
+.section {
+  background-color: $surface-dark;
+  padding: $space-xxxl 0;
+  position: relative;
+  overflow: hidden;
+
+  @include respond-above(md) {
+    padding: $space-huge 0;
+  }
+}
+
+.container {
+  padding: 0 $space-md;
+
+  @include respond-above(md) {
+    padding: 0 $space-xl;
+  }
+}
+
+.header {
+  margin-bottom: $space-xxl;
+}
+
+.explorer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-xl;
+  align-items: stretch;
+
+  @include respond-above(lg) {
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: $space-xxl;
+  }
+}
+
+.tabList {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid $border;
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+  width: 100%;
+  text-align: left;
+  padding: $space-lg $space-md;
+  border-bottom: 1px solid $border;
+  border-left: 3px solid transparent;
+  background-color: transparent;
+  color: rgba($foreground-light, 0.72);
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    padding-left $transition-fast;
+
+  &:hover {
+    color: $foreground-light;
+    background-color: rgba($foreground-light, 0.04);
+    padding-left: $space-lg;
+  }
+
+  &.active {
+    color: $foreground-light;
+    background-color: rgba($primary, 0.14);
+    border-left-color: $accent;
+    padding-left: $space-lg;
+
+    .tabNum {
+      color: $accent;
+    }
+
+    .tabArrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+
+.tabNum {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 800;
+  color: $text-muted;
+  min-width: 28px;
+  transition: color $transition-fast;
+}
+
+.tabTitle {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-lg;
+  font-weight: 700;
+  flex: 1 1 auto;
+  line-height: 1.3;
+}
+
+.tabArrow {
+  font-size: $text-sm;
+  color: $accent;
+  opacity: 0;
+  transform: translateX(-$space-xs);
+  transition: opacity $transition-fast, transform $transition-fast;
+}

@@ -1,80 +1,40 @@
 .marqueeContainer {
   position: relative;
-  overflow: hidden;
   width: 100%;
-  padding: 6px 0;
-  display: flex;
-  user-select: none;
-
-  &::before,
-  &::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 50px;
-    z-index: 2;
-    pointer-events: none;
-
-    @include respond-above(md) {
-      width: 100px;
-    }
-  }
-
-  &::before {
-    left: 0;
-    background: linear-gradient(
-      to right,
-      #ffffff 0%,
-      rgba(255, 255, 255, 0) 100%
-    );
-  }
-
-  &::after {
-    right: 0;
-    background: linear-gradient(
-      to left,
-      #ffffff 0%,
-      rgba(255, 255, 255, 0) 100%
-    );
-  }
+  padding: $space-xs 0;
 }
 
-.track {
-  display: inline-flex;
+.logoGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 20px;
-  animation: scrollLeft 35s linear infinite;
-  will-change: transform;
-
-  &:hover {
-    // animation-play-state: paused;
-  }
+  gap: $space-md;
 
   @include respond-above(md) {
-    gap: 24px;
+    gap: $space-lg;
   }
-}
-
-.trackReverse {
-  animation: scrollRight 35s linear infinite;
 }
 
 .logoCard {
   @include flexCenter;
-  background-color: #ffffff;
-
-  border-radius: 12px;
-  padding: 16px 24px;
-  width: 210px;
-  height: 94px;
+  background-color: $foreground-light;
+  border: 1px solid $border-light;
+  border-radius: $radius-xl;
+  padding: $space-md $space-lg;
+  width: 170px;
+  height: 86px;
   flex-shrink: 0;
+  overflow: hidden;
   transition:
     border-color $transition-fast,
-    box-shadow $transition-fast;
+    box-shadow $transition-fast,
+    transform $transition-fast;
 
   &:hover {
-    border: 1px solid rgba($primary, 0.45);
+    border-color: rgba($primary, 0.45);
+    box-shadow: $shadow-md;
+    transform: translateY(-2px);
 
     .logoImg {
       filter: grayscale(0%);
@@ -83,15 +43,15 @@
   }
 
   @include respond-above(md) {
-    width: 230px;
-    height: 100px;
+    width: 215px;
+    height: 98px;
   }
 }
 
 .logoImg {
   width: auto;
   height: auto;
-  max-width: 140px;
+  max-width: 135px;
   max-height: 48px;
   object-fit: contain;
   display: block;
@@ -100,23 +60,5 @@
   transition:
     filter $transition-fast,
     opacity $transition-fast;
-  transform: scale(1.5);
-}
-
-@keyframes scrollLeft {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(calc(-100% / 3));
-  }
-}
-
-@keyframes scrollRight {
-  0% {
-    transform: translateX(calc(-100% / 3));
-  }
-  100% {
-    transform: translateX(0);
-  }
+  transform: scale(1.35);
 }

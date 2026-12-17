@@ -32,23 +32,34 @@ export default function DpdpaServicesGrid({ isHome }) {
               data-aos-delay={(idx % 3) * 100}
             >
               <div className={styles.bgIconOverlay} aria-hidden="true">
-                <Image
-                  src={srv.bgIcon}
-                  alt=""
-                  width={210}
-                  height={210}
-                  className={styles.bgIconImg}
-                />
+                {srv.iconClass ? (
+                  <i className={`${srv.iconClass} ${styles.bgIconFont}`} />
+                ) : (
+                  <Image
+                    src={srv.bgIcon}
+                    alt=""
+                    width={210}
+                    height={210}
+                    className={styles.bgIconImg}
+                  />
+                )}
               </div>
 
               <div className={styles.iconBox}>
-                <Image
-                  src={srv.icon}
-                  alt={srv.title}
-                  width={38}
-                  height={38}
-                  className={styles.iconImg}
-                />
+                {srv.iconClass ? (
+                  <i
+                    className={`${srv.iconClass} ${styles.iconFont}`}
+                    aria-hidden="true"
+                  />
+                ) : (
+                  <Image
+                    src={srv.icon}
+                    alt={srv.title}
+                    width={38}
+                    height={38}
+                    className={styles.iconImg}
+                  />
+                )}
               </div>
 
               <h3 className={styles.cardTitle}>{srv.title}</h3>

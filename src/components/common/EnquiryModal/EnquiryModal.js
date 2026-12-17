@@ -22,6 +22,7 @@ const INTEREST_OPTIONS = [
   "DPDPA compliance",
   "ISO/IEC 27001 · 27701 · 42001",
   "GDPR & UAE Privacy Regulations",
+  "Application & Web Development",
   "Technology Solutions (Qualys, OpenText, Securely Share, SearchInform)",
   "Cybersecurity & VAPT",
   "Training & Certifications",

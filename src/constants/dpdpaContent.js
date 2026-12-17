@@ -70,72 +70,63 @@ export const DPDPA_MYTH_FACT = {
 
 export const DPDPA_SERVICES_LIST = [
   {
-    icon: "/images/cyberguard/cyber-security-min-70x70.png",
-    bgIcon: "/images/cyberguard/cyber-security.png",
+    iconClass: "fas fa-clipboard-check",
     title: "DPDPA Readiness Assessment",
     deliverable:
       "Personal-data inventory and data-flow map, gap report against every Act and Rules obligation, risk heat-map and prioritised roadmap.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/fingerprint-min-70x70.png",
-    bgIcon: "/images/cyberguard/fingerprint.png",
+    iconClass: "fas fa-file-signature",
     title: "Notice & Consent Architecture",
     deliverable:
       "Plain-language, multilingual privacy notices and consent journeys, ready to work with registered Consent Managers.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/encryption-min-70x70.png",
-    bgIcon: "/images/cyberguard/encryption.png",
+    iconClass: "fas fa-shield-alt",
     title: "Security Safeguards Implementation",
     deliverable:
       "Identity and MFA, privileged access, endpoint protection, encryption, logging and monitoring: the controls that prevent and detect breaches.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/monitoring-min-70x70.png",
-    bgIcon: "/images/cyberguard/monitoring.png",
+    iconClass: "fas fa-bell",
     title: "Breach Readiness & Reporting",
     deliverable:
       "Detection and response playbook, Data Protection Board and CERT-In reporting workflow, tabletop exercises.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/fingerprint-min-70x70.png",
-    bgIcon: "/images/cyberguard/fingerprint.png",
+    iconClass: "fas fa-user-shield",
     title: "Data Principal Rights Management",
     deliverable:
       "Workflows for access, correction, erasure, nomination and grievance redressal requests within prescribed statutory windows.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/settings-min-70x70.png",
-    bgIcon: "/images/cyberguard/settings.png",
+    iconClass: "fas fa-handshake",
     title: "Vendor & Processor Governance",
     deliverable:
       "Supplier risk assessments, processor due diligence, and statutory DPDPA clauses for all third-party data-processing contracts.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/cloud-storage-min-70x70.png",
-    bgIcon: "/images/cyberguard/cloud-storage.png",
+    iconClass: "fas fa-landmark",
     title: "Policies & Corporate Governance",
     deliverable:
       "Comprehensive privacy policy, retention and deletion schedules, roles and accountability frameworks.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/cyber-security-min-70x70.png",
-    bgIcon: "/images/cyberguard/cyber-security.png",
+    iconClass: "fas fa-chalkboard-teacher",
     title: "Training & Workforce Awareness",
     deliverable:
       "Role-based practical sessions for executive leadership, IT engineering, HR, marketing and customer support teams.",
     link: "/contact",
   },
   {
-    icon: "/images/cyberguard/monitoring-min-70x70.png",
-    bgIcon: "/images/cyberguard/monitoring.png",
+    iconClass: "fas fa-sync-alt",
     title: "Ongoing Compliance Support",
     deliverable:
       "Periodic reviews, control monitoring, statutory regulatory updates and audit support to guarantee year-round readiness.",

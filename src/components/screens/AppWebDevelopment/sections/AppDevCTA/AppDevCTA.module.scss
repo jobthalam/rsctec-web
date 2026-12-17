@@ -1,0 +1,121 @@
+.section {
+  position: relative;
+  background-image: $gradient-primary;
+  padding: $space-xxl 0;
+  overflow: hidden;
+
+  @include respond-above(md) {
+    padding: $space-xxxl 0;
+  }
+}
+
+.watermark {
+  position: absolute;
+  right: -$space-xxl;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 380px;
+  height: 380px;
+  background-image: url("/images/about/logo-big-white-576x576.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.09;
+  pointer-events: none;
+}
+
+.container {
+  padding: 0 $space-md;
+  position: relative;
+
+  @include respond-above(md) {
+    padding: 0 $space-xl;
+  }
+}
+
+.contentWrap {
+  display: flex;
+  flex-direction: column;
+  gap: $space-lg;
+  align-items: center;
+  text-align: center;
+
+  @include respond-above(lg) {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  max-width: 680px;
+}
+
+.headline {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-2xl;
+  font-weight: 800;
+  color: $foreground-light;
+  letter-spacing: -0.01em;
+  margin-bottom: $space-sm;
+
+  @include respond-above(md) {
+    font-size: $text-3xl;
+  }
+}
+
+.subtext {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-base;
+  color: rgba($foreground-light, 0.88);
+  margin: 0;
+}
+
+.btnCol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $space-md;
+  flex-shrink: 0;
+}
+
+.primaryBtn {
+  @include flexCenter;
+  display: inline-flex;
+  padding: $space-md $space-xl;
+  background-color: $foreground-light;
+  color: $primary;
+  border-radius: $radius-lg;
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: $shadow-lg;
+  transition: opacity $transition-fast, transform $transition-fast;
+
+  &:hover {
+    opacity: 0.94;
+    transform: translateY(-2px);
+  }
+}
+
+.secondaryBtn {
+  @include flexCenter;
+  display: inline-flex;
+  padding: $space-md $space-xl;
+  background-color: rgba($foreground-light, 0.12);
+  color: $foreground-light;
+  border: 1px solid rgba($foreground-light, 0.45);
+  border-radius: $radius-lg;
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color $transition-fast, transform $transition-fast;
+
+  &:hover {
+    background-color: rgba($foreground-light, 0.22);
+    transform: translateY(-2px);
+  }
+}

@@ -2,15 +2,13 @@ import React from "react";
 import Image from "next/image";
 import styles from "./MarqueeRow.module.scss";
 
-export default function MarqueeRow({ items, reverse = false }) {
-  const tripleItems = [...items, ...items, ...items];
-
+export default function MarqueeRow({ items }) {
   return (
     <div className={styles.marqueeContainer}>
-      <div className={`${styles.track} ${reverse ? styles.trackReverse : ""}`}>
-        {tripleItems.map((item, idx) => (
+      <div className={styles.logoGrid}>
+        {items.map((item) => (
           <div
-            key={`${item.name}-${idx}`}
+            key={item.name}
             className={styles.logoCard}
             title={item.name}
           >

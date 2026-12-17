@@ -20,6 +20,7 @@ const INDUSTRY_OPTIONS = [
 
 const INTEREST_OPTIONS = [
   "DPDPA compliance",
+  "Application & Web Development",
   "Cybersecurity",
   "Cloud security",
   "Training",

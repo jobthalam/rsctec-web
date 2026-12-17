@@ -54,7 +54,7 @@ export default function DesktopNav() {
                 <div className={`${styles.dropdown} ${isOpen ? styles.dropdownOpen : ""}`}>
                   <ul className={styles.dropdownList}>
                     {item.submenu.map((sub) => {
-                      const isSubActive = isLinkActive(sub.href);
+                      const isSubActive = pathname === sub.href;
                       return (
                         <li key={sub.label} className={styles.dropdownItem}>
                           <Link

@@ -1,0 +1,14 @@
+.hero {
+  position: relative;
+}
+
+.heroAction {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: $space-md;
+
+  @include respond-above(md) {
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+}
