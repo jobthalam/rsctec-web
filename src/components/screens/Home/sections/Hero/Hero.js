@@ -6,7 +6,8 @@ import Container from "@/components/ui/Container/Container";
 import { useApp } from "@/context/AppContext";
 import styles from "./Hero.module.scss";
 
-const SLIDE_DURATION = 5500;
+const HERO_FALLBACK_VIDEO = "/hero-video-1.mp4";
+const GESTURE_EVENTS = ["touchstart", "touchend", "scroll", "click"];
 
 const SLIDES = [
   {
@@ -29,15 +30,31 @@ const SLIDES = [
 export default function Hero() {
   const [currentSlide] = useState(0);
   const videoRef = useRef(null);
-  const { setVideoLoaded, openEnquiryModal } = useApp();
+  const {
+    heroVideoUrl,
+    videoLoadError,
+    preloadHeroVideo,
+    setVideoLoaded,
+    isPreloaderDone,
+    openEnquiryModal,
+  } = useApp();
+
+  const videoSrc =
+    heroVideoUrl || (videoLoadError ? HERO_FALLBACK_VIDEO : undefined);
 
   const handleVideoReady = () => {
-    setVideoLoaded(true);
+    if (videoSrc) {
+      setVideoLoaded(true);
+    }
   };
 
   useEffect(() => {
+    preloadHeroVideo();
+  }, [preloadHeroVideo]);
+
+  useEffect(() => {
     const video = videoRef.current;
-    if (!video) return;
+    if (!video || !videoSrc) return;
 
     // Fix iOS WebKit autoplay requirement: defaultMuted must be true
     video.defaultMuted = true;
@@ -46,55 +63,74 @@ export default function Hero() {
     video.setAttribute("playsinline", "");
     video.setAttribute("webkit-playsinline", "");
 
-    if (video.readyState >= 1) {
-      handleVideoReady();
-    }
+    let cleanupUnlock = null;
 
     const startPlayback = () => {
       const playPromise = video.play();
-      if (playPromise !== undefined) {
-        playPromise.catch(() => {
-          // iOS Low Power Mode / gesture restriction fallback
-          const unlock = () => {
-            video.play().catch(() => {});
-            cleanup();
-          };
+      if (playPromise === undefined) return;
 
-          const cleanup = () => {
-            window.removeEventListener("touchstart", unlock);
-            window.removeEventListener("touchend", unlock);
-            window.removeEventListener("scroll", unlock);
-            window.removeEventListener("click", unlock);
-          };
+      playPromise.catch(() => {
+        // iOS Low Power Mode / gesture restriction fallback
+        const cleanup = () => {
+          GESTURE_EVENTS.forEach((evt) =>
+            window.removeEventListener(evt, unlock)
+          );
+        };
+        const unlock = () => {
+          video.play().catch(() => {});
+          cleanup();
+        };
 
-          window.addEventListener("touchstart", unlock, { once: true, passive: true });
-          window.addEventListener("touchend", unlock, { once: true, passive: true });
-          window.addEventListener("scroll", unlock, { once: true, passive: true });
-          window.addEventListener("click", unlock, { once: true, passive: true });
-        });
+        cleanupUnlock = cleanup;
+        GESTURE_EVENTS.forEach((evt) =>
+          window.addEventListener(evt, unlock, { once: true, passive: true })
+        );
+      });
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === "visible" && video.paused) {
+        video.play().catch(() => {});
       }
     };
 
+    if (video.readyState >= 3) {
+      setVideoLoaded(true);
+    }
+
     startPlayback();
-  }, []);
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    return () => {
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+      if (cleanupUnlock) cleanupUnlock();
+    };
+  }, [videoSrc, setVideoLoaded]);
+
+  const handleVideoEnded = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.currentTime = 0;
+    video.play().catch(() => {});
+  };
 
   return (
     <section className={styles.hero}>
       <video
         ref={videoRef}
         className={styles.bgVideo}
-        src="/hero-video.mp4"
+        src={videoSrc}
         autoPlay
         loop
         muted
         playsInline
         preload="auto"
         poster="/images/cyberguard/bg-home5.jpg"
-        onLoadedMetadata={handleVideoReady}
-        onLoadedData={handleVideoReady}
         onCanPlay={handleVideoReady}
+        onCanPlayThrough={handleVideoReady}
         onPlaying={handleVideoReady}
         onError={handleVideoReady}
+        onEnded={handleVideoEnded}
       />
       <div className={styles.videoOverlay} />
       <div className={styles.overlay} />
@@ -103,15 +139,16 @@ export default function Hero() {
         <div className={styles.fadeWrapper}>
           {SLIDES.map((slide, idx) => {
             const isActive = currentSlide === idx;
+            const shouldAnimate = isActive && isPreloaderDone;
             const words = slide.title.split(" ");
             return (
               <div
                 key={slide.id}
-                className={`${styles.slide} ${isActive ? styles.activeSlide : ""}`}
+                className={`${styles.slide} ${shouldAnimate ? styles.activeSlide : ""}`}
                 aria-hidden={!isActive}
               >
                 <div
-                  key={isActive ? `${slide.id}-active` : `${slide.id}-idle`}
+                  key={shouldAnimate ? `${slide.id}-active` : `${slide.id}-idle`}
                   className={styles.content}
                 >
                   {slide.subtitle && (
@@ -139,7 +176,10 @@ export default function Hero() {
                     >
                       {slide.primaryCta.label}
                     </button>
-                    <Link href={slide.secondaryCta.href} className={styles.secondaryBtn}>
+                    <Link
+                      href={slide.secondaryCta.href}
+                      className={styles.secondaryBtn}
+                    >
                       {slide.secondaryCta.label}
                     </Link>
                   </div>

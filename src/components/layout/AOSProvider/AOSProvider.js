@@ -5,14 +5,31 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import { useApp } from "@/context/AppContext";
 import styles from "./AOSProvider.module.scss";
+
+const MIN_PRELOADER_MS = 400;
+const VIDEO_PRELOAD_SAFETY_MS = 25000;
 
 export default function AOSProvider({ children }) {
   const pathname = usePathname();
-  const [isLoading, setIsLoading] = useState(true);
+  const isHomePage = pathname === "/";
+  const {
+    isVideoLoaded,
+    videoLoadError,
+    preloadHeroVideo,
+    setPreloaderDone,
+  } = useApp();
+
+  const [minTimePassed, setMinTimePassed] = useState(false);
+  const [safetyTimeout, setSafetyTimeout] = useState(false);
   const [isHidden, setIsHidden] = useState(false);
 
-  // Initialize AOS immediately on mount so elements are never stuck invisible
+  const isLoading =
+    !minTimePassed ||
+    (isHomePage && !isVideoLoaded && !videoLoadError && !safetyTimeout);
+
+  // Initialize AOS and start full hero video preload on home route
   useEffect(() => {
     AOS.init({
       duration: 800,
@@ -22,9 +39,33 @@ export default function AOSProvider({ children }) {
       delay: 50,
     });
 
-    const fadeTimer = setTimeout(() => {
-      setIsLoading(false);
-    }, 350);
+    if (isHomePage) {
+      preloadHeroVideo();
+    }
+
+    const minTimer = setTimeout(() => {
+      setMinTimePassed(true);
+    }, MIN_PRELOADER_MS);
+
+    const safetyTimer = isHomePage
+      ? setTimeout(() => {
+          setSafetyTimeout(true);
+        }, VIDEO_PRELOAD_SAFETY_MS)
+      : null;
+
+    return () => {
+      clearTimeout(minTimer);
+      if (safetyTimer) clearTimeout(safetyTimer);
+    };
+  }, [isHomePage, preloadHeroVideo]);
+
+  // Dismiss preloader overlay once loading conditions are satisfied
+  useEffect(() => {
+    if (isLoading) return;
+
+    const revealTimer = setTimeout(() => {
+      setPreloaderDone(true);
+    }, 50);
 
     const removeTimer = setTimeout(() => {
       setIsHidden(true);
@@ -33,13 +74,13 @@ export default function AOSProvider({ children }) {
       } else {
         AOS.refresh();
       }
-    }, 900);
+    }, 550);
 
     return () => {
-      clearTimeout(fadeTimer);
+      clearTimeout(revealTimer);
       clearTimeout(removeTimer);
     };
-  }, []);
+  }, [isLoading, setPreloaderDone]);
 
   // Re-trigger AOS refresh whenever the route changes
   useEffect(() => {
