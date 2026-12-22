@@ -72,10 +72,6 @@
   align-items: center;
   gap: $space-md;
   margin-top: $space-md;
-
-  @include respond-above(md) {
-    padding-left: calc(#{$space-xxl} + #{$space-md});
-  }
 }
 
 .acceptBtn {

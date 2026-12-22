@@ -22,8 +22,8 @@ export const COOKIE_BANNER_CONTENT = {
   parentalLabel: "Parental consent",
   privacyLabel: "Privacy Policy",
   privacyHref: "/contact#grievance",
-  complianceLabel: "DPDP Act, 2023 Compliant",
-  complianceHref: "/dpdpa-compliance",
+  poweredByLabel: "Powered by Whitehats iConsento",
+  poweredByHref: "https://whitehats.in",
 };
 
 export const COOKIE_PREFERENCES_CONTENT = {
@@ -36,8 +36,8 @@ export const COOKIE_PREFERENCES_CONTENT = {
   alwaysOnLabel: "Always on",
   privacyLabel: "Privacy Policy",
   privacyHref: "/contact#grievance",
-  complianceLabel: "DPDP Act, 2023 Compliant",
-  complianceHref: "/dpdpa-compliance",
+  poweredByLabel: "Powered by Whitehats iConsento",
+  poweredByHref: "https://whitehats.in",
 };
 
 export const COOKIE_CATEGORIES = [
@@ -80,6 +80,6 @@ export const PARENTAL_CONSENT_CONTENT = {
   saveLabel: "Save parental choice",
   privacyLabel: "Privacy Policy",
   privacyHref: "/contact#grievance",
-  complianceLabel: "DPDP Act, 2023 Compliant",
-  complianceHref: "/dpdpa-compliance",
+  poweredByLabel: "Powered by Whitehats iConsento",
+  poweredByHref: "https://whitehats.in",
 };

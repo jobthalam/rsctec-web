@@ -88,12 +88,14 @@ export default function CookieBanner({
           >
             {COOKIE_BANNER_CONTENT.privacyLabel}
           </Link>
-          <Link
-            href={COOKIE_BANNER_CONTENT.complianceHref}
+          <a
+            href={COOKIE_BANNER_CONTENT.poweredByHref}
+            target="_blank"
+            rel="noopener noreferrer"
             className={styles.complianceLink}
           >
-            {COOKIE_BANNER_CONTENT.complianceLabel}
-          </Link>
+            {COOKIE_BANNER_CONTENT.poweredByLabel}
+          </a>
         </div>
       </div>
     </section>

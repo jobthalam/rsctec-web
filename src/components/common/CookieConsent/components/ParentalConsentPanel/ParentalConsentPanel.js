@@ -26,8 +26,8 @@ export default function ParentalConsentPanel({
       onPrimary={onSave}
       privacyLabel={PARENTAL_CONSENT_CONTENT.privacyLabel}
       privacyHref={PARENTAL_CONSENT_CONTENT.privacyHref}
-      complianceLabel={PARENTAL_CONSENT_CONTENT.complianceLabel}
-      complianceHref={PARENTAL_CONSENT_CONTENT.complianceHref}
+      poweredByLabel={PARENTAL_CONSENT_CONTENT.poweredByLabel}
+      poweredByHref={PARENTAL_CONSENT_CONTENT.poweredByHref}
     >
       <div className={styles.consentCard}>
         <div className={styles.infoRow}>

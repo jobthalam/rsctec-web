@@ -27,8 +27,8 @@ export default function CookiePreferencesPanel({
       onPrimary={onSave}
       privacyLabel={COOKIE_PREFERENCES_CONTENT.privacyLabel}
       privacyHref={COOKIE_PREFERENCES_CONTENT.privacyHref}
-      complianceLabel={COOKIE_PREFERENCES_CONTENT.complianceLabel}
-      complianceHref={COOKIE_PREFERENCES_CONTENT.complianceHref}
+      poweredByLabel={COOKIE_PREFERENCES_CONTENT.poweredByLabel}
+      poweredByHref={COOKIE_PREFERENCES_CONTENT.poweredByHref}
     >
       {COOKIE_CATEGORIES.map((category) => {
         const dotClass = styles[category.dotVariant] || styles.necessary;

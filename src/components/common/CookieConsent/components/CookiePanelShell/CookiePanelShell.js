@@ -15,8 +15,8 @@ export default function CookiePanelShell({
   onPrimary,
   privacyLabel,
   privacyHref,
-  complianceLabel,
-  complianceHref,
+  poweredByLabel,
+  poweredByHref,
 }) {
   return (
     <div className={styles.card}>
@@ -60,9 +60,14 @@ export default function CookiePanelShell({
           <Link href={privacyHref} className={styles.privacyLink}>
             {privacyLabel}
           </Link>
-          <Link href={complianceHref} className={styles.complianceLink}>
-            {complianceLabel}
-          </Link>
+          <a
+            href={poweredByHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.complianceLink}
+          >
+            {poweredByLabel}
+          </a>
         </div>
       </div>
     </div>
