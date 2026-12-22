@@ -54,7 +54,7 @@ export default function AdminLogin() {
         <div className={styles.brand}>
           <Image
             src="/logo/logo.png"
-            alt="RS Consulting"
+            alt="RSC TechAsist"
             width={120}
             height={55}
             className={styles.logo}
@@ -141,7 +141,7 @@ export default function AdminLogin() {
         </form>
 
         <div className={styles.footer}>
-          RS Consulting — Internal Administrative Console
+          RSC TechAsist — Internal Administrative Console
         </div>
       </div>
     </main>

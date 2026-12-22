@@ -158,7 +158,7 @@ export default function EnquiryModal() {
       <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
         <div className={styles.modalHeader}>
           <div>
-            <span className={styles.eyebrow}>RS CONSULTING</span>
+            <span className={styles.eyebrow}>RSC TECHASIST</span>
             <h2 id="enquiry-modal-title" className={styles.title}>
               {enquiryModal.subject || "Book a Free Consultation"}
             </h2>

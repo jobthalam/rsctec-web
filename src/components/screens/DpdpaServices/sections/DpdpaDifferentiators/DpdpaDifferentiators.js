@@ -9,7 +9,7 @@ export default function DpdpaDifferentiators() {
     <section className={styles.section}>
       <Container className={styles.container}>
         <SectionHeader
-          subtitle="WHY RS CONSULTING"
+          subtitle="WHY RSC TECHASIST"
           title="Security-Led, Not Paperwork-Led Cyber Defense"
           description="We implement the practical technical safeguards required to satisfy the DPDP Act and protect enterprise networks, rather than stopping at policy checklists."
           variant="light"

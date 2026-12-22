@@ -1,10 +1,10 @@
 // ====================================================
-// RS Consulting — DPDPA Core Content & Offerings
+// RSC TechAsist — DPDPA Core Content & Offerings
 // ====================================================
 
 export const DPDPA_SEO = {
   url: "/dpdpa-compliance",
-  title: "DPDPA Compliance Services in India | RS Consulting",
+  title: "DPDPA Compliance Services in India | RSC TechAsist",
   description:
     "Get DPDPA-ready before May 2027. Security-led DPDP Act compliance: gap assessment, consent, breach readiness and controls. Chennai-based experts.",
   keywords: [
@@ -168,7 +168,7 @@ export const DPDPA_TECH_MAPPINGS = [
   {
     obligation: "Detect breaches and report on time",
     howWeAddress: "24/7 continuous monitoring plus tested breach-response playbook",
-    partner: "Qualys + RS Consulting Services",
+    partner: "Qualys + RSC TechAsist Services",
     logo: "/images/partner-logos/Qualys.avif",
   },
 ];

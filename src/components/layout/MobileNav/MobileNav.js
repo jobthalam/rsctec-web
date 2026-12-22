@@ -49,10 +49,10 @@ export default function MobileNav({ isOpen, onClose }) {
     <div className={styles.overlay} onClick={onClose} role="dialog" aria-modal="true">
       <div className={styles.drawer} onClick={(e) => e.stopPropagation()}>
         <div className={styles.header}>
-          <Link href="/" className={styles.brand} onClick={onClose} aria-label="RS Consulting Home">
+          <Link href="/" className={styles.brand} onClick={onClose} aria-label="RSC TechAsist Home">
             <Image
               src="/logo/logo.png"
-              alt="RS Consulting"
+              alt="RSC TechAsist"
               width={130}
               height={58}
               className={styles.mobileLogoImg}

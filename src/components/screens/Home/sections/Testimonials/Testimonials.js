@@ -10,7 +10,7 @@ const REVIEWS = [
     role: "Chief Information Security Officer",
     company: "BFSI Sector",
     quote:
-      "RS Consulting orchestrated our vulnerability management and regulatory security controls seamlessly. Their security-first methodology and deep partner technology expertise gave us immense confidence.",
+      "RSC TechAsist orchestrated our vulnerability management and regulatory security controls seamlessly. Their security-first methodology and deep partner technology expertise gave us immense confidence.",
   },
   {
     name: "Fintech Platform Lead",

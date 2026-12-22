@@ -19,7 +19,7 @@ export default function AdminSidebar({ items, activeId, onSelect }) {
         <div className={styles.brand}>
           <Image
             src="/logo/logo.png"
-            alt="RS Consulting"
+            alt="RSC TechAsist"
             width={110}
             height={51}
             className={styles.logo}

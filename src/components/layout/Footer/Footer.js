@@ -31,11 +31,11 @@ export default function Footer() {
             <Link
               href="/"
               className={styles.brand}
-              aria-label="RS Consulting Home"
+              aria-label="RSC TechAsist Home"
             >
               <Image
                 src="/logo/white-logo.png"
-                alt="RS Consulting"
+                alt="RSC TechAsist"
                 width={160}
                 height={74}
                 className={styles.footerLogoImg}

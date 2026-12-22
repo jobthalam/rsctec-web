@@ -1,9 +1,9 @@
 // ====================================================
-// RS Consulting — Advisory & Technical Services Data (/services)
+// RSC TechAsist — Advisory & Technical Services Data (/services)
 // ====================================================
 
 export const SERVICES_SEO = {
-  title: "Advisory & Technical Services | RS Consulting",
+  title: "Advisory & Technical Services | RSC TechAsist",
   description:
     "Independent advisory and technical services in information security, data privacy, AI governance, security assessments (VAPT), and vCISO/DPO support aligned to ISO 27001, 27701, 42001, GDPR, DPDP Act, and UAE privacy regulations.",
 };
@@ -13,7 +13,7 @@ export const SERVICES_HERO = {
   subtitle: "Information Security · Data Privacy · AI Governance",
   breadcrumb: "Services",
   intro:
-    "Alongside our technology solutions, RS Consulting now offers independent advisory services in security and privacy, helping organisations meet evolving global regulatory requirements with practical, security-led programmes.",
+    "Alongside our technology solutions, RSC TechAsist now offers independent advisory services in security and privacy, helping organisations meet evolving global regulatory requirements with practical, security-led programmes.",
 };
 
 export const ADVISORY_SERVICES_LIST = {

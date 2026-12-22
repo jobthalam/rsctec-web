@@ -85,11 +85,11 @@ export default function Header() {
             <Link
               href="/"
               className={styles.logo}
-              aria-label="RS Consulting Home"
+              aria-label="RSC TechAsist Home"
             >
               <Image
                 src="/logo/logo.png"
-                alt="RS Consulting"
+                alt="RSC TechAsist"
                 width={150}
                 height={69}
                 className={styles.logoImg}

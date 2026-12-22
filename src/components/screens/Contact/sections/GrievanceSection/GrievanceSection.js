@@ -12,7 +12,7 @@ export default function GrievanceSection() {
           <SectionHeader
             subtitle="DPDP Act, 2023 Statutory Compliance"
             title="Data Principal Grievance Redressal Mechanism"
-            description="In accordance with the provisions of Section 8 and Section 13 of the Digital Personal Data Protection Act, 2023, RS Consulting has instituted a transparent and accessible mechanism for Data Principals to exercise their statutory rights and register grievances."
+            description="In accordance with the provisions of Section 8 and Section 13 of the Digital Personal Data Protection Act, 2023, RSC TechAsist has instituted a transparent and accessible mechanism for Data Principals to exercise their statutory rights and register grievances."
             variant="dark"
             alignment="center"
           />

@@ -32,7 +32,7 @@ export default function VideoBanner() {
             The Deadline Won&apos;t Move. Your Compliance Can.
           </h2>
           <p className={styles.desc}>
-            Talk to an RS Consulting specialist about where your organisation
+            Talk to an RSC TechAsist specialist about where your organisation
             stands today. Failure to implement reasonable security safeguards
             exposes Data Fiduciaries to penalties of up to ₹250 crore per
             instance.

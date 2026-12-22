@@ -21,7 +21,7 @@ export default function SolutionsArchitecture() {
           <ExpandOnView direction="bottom" duration={850} className={styles.diagramCard}>
             <Image
               src="/images/solutions/web-02-02.png"
-              alt="RS Consulting Multi-Layered Security Architecture"
+              alt="RSC TechAsist Multi-Layered Security Architecture"
               width={1060}
               height={520}
               className={styles.diagramImg}

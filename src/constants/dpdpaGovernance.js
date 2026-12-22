@@ -1,5 +1,5 @@
 // ====================================================
-// RS Consulting — DPDPA Governance, Methodology & FAQs
+// RSC TechAsist — DPDPA Governance, Methodology & FAQs
 // ====================================================
 
 export const DPDPA_METHODOLOGY_STEPS = [
@@ -182,12 +182,12 @@ export const DPDPA_FAQS = [
   { q: "We already have ISO 27001. Isn't that enough?", a: "It's a strong foundation, and we reuse your existing controls. However, DPDPA adds India-specific requirements such as bilingual notice formats, verifiable parental consent, Consent Manager interoperability, Data Protection Board reporting and grievance timelines." },
   { q: "How does DPDPA relate to CERT-In directions?", a: "They work together. CERT-In requires cyber incidents to be reported within 6 hours, while DPDPA requires personal-data breaches to be reported to the Data Protection Board and affected individuals. We build a unified breach-response process that covers both." },
   { q: "How long does a readiness assessment take?", a: "Typically 2 to 4 weeks, depending on the number of systems, business units, data flows, and third-party vendors involved." },
-  { q: "We have no in-house IT or security team. Can you still help?", a: "Yes. RS Consulting can implement the required technical controls, draft policies, configure security tools, and support your organization on an ongoing basis without needing an internal security department." },
+  { q: "We have no in-house IT or security team. Can you still help?", a: "Yes. RSC TechAsist can implement the required technical controls, draft policies, configure security tools, and support your organization on an ongoing basis without needing an internal security department." },
 ];
 
 export const DPDPA_CLOSING_CTA = {
   headline: "The deadline won't move. Your compliance can.",
-  text: "Talk to an RS Consulting specialist about where your organisation stands today.",
+  text: "Talk to an RSC TechAsist specialist about where your organisation stands today.",
   phone: "+91 97910 21099",
   email: "konnect@rsctec.com",
 };

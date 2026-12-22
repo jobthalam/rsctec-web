@@ -1,10 +1,10 @@
 // ====================================================
-// RS Consulting — Corporate Website Constants
+// RSC TechAsist — Corporate Website Constants
 // Conforms to rules.md: Hardcoded content in constants.js
 // ====================================================
 
 export const COMPANY_INFO = {
-  brandName: "RS Consulting",
+  brandName: "RSC TechAsist",
   legalName: "RSC Techasist Private Limited",
   cin: "U62020TN2024PTC171029",
   tagline: "Resilient Cybersecurity & Data Privacy for Regulated Enterprises",
@@ -357,12 +357,12 @@ export const HOME_SOLUTIONS_TABS = {
 };
 
 export const HOME_ABOUT_BLOCK = {
-  eyebrow: "About RS Consulting",
+  eyebrow: "About RSC TechAsist",
   headline:
     // "Pure play Information Security, Cyber Risk Management consulting & Cloud Services Company.",
     "Pure Play Cyber Security , Data Privacy consulting and managed services company",
   paragraphs: [
-    "RS Consulting (RSC Techasist Private Limited) delivers Pure-play cybersecurity firm combining hands-on technical services with expert consulting across information security and data privacy. With over four decades of collective team leadership across banking, payments, and technology, we don't stop at paperwork—we implement the technical controls that keep your enterprise resilient.",
+    "RSC TechAsist (RSC Techasist Private Limited) delivers Pure-play cybersecurity firm combining hands-on technical services with expert consulting across information security and data privacy. With over four decades of collective team leadership across banking, payments, and technology, we don't stop at paperwork—we implement the technical controls that keep your enterprise resilient.",
     "We help organisations stay ahead of emerging threats and meet evolving global regulatory requirements, by implementing the controls that actually protect their data, not just the policies around it.",
   ],
   checkpoints: [
@@ -375,7 +375,7 @@ export const HOME_ABOUT_BLOCK = {
 };
 
 export const ABOUT_PAGE_DATA = {
-  heroTitle: "About RS Consulting",
+  heroTitle: "About RSC TechAsist",
   heroSubtitle:
     "A pure-play cybersecurity company delivering technology solutions and advisory services in information security and data privacy, helping enterprises worldwide protect their systems and personal data while staying aligned with evolving regulations.",
   whoWeAre: {
@@ -383,7 +383,7 @@ export const ABOUT_PAGE_DATA = {
     title:
       "Security Built Into Systems and Processes, Not Just Policy Documents",
     paragraphs: [
-      "RS Consulting is the brand of RSC Techasist Private Limited, a pure-play cybersecurity company headquartered in Chennai. We offer technology solutions and advisory services across information security and data privacy, for enterprises in banking, payments, fintech, technology and other highly regulated sectors.",
+      "RSC TechAsist is the brand of RSC Techasist Private Limited, a pure-play cybersecurity company headquartered in Chennai. We offer technology solutions and advisory services across information security and data privacy, for enterprises in banking, payments, fintech, technology and other highly regulated sectors.",
       "Founded in 2015 as a proprietorship, the firm was incorporated as RSC Techasist Private Limited in 2024. Our leadership team brings more than 40 years of collective experience in IT and information security. They have seen technology grow from a tool that supported business operations into the lifeline businesses run on. That experience shapes how we work: security has to be built into systems and processes, not written into policy documents and filed away.",
     ],
   },
@@ -422,8 +422,8 @@ export const ABOUT_PAGE_DATA = {
     },
   ],
   whyUs: {
-    eyebrow: "WHY RS CONSULTING",
-    title: "Why Regulated Enterprises Choose RS Consulting",
+    eyebrow: "WHY RSC TECHASIST",
+    title: "Why Regulated Enterprises Choose RSC TechAsist",
     items: [
       {
         title: "Security-led, not paperwork-led",

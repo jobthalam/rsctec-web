@@ -10,7 +10,7 @@ export default function ConsentBlock({
   return (
     <div className={styles.consentBlock}>
       <p className={styles.noticeText}>
-        RSC Techasist Private Limited (RS Consulting) will use the details you provide only to
+        RSC Techasist Private Limited (RSC TechAsist) will use the details you provide only to
         respond to your enquiry and share information about the services you selected. We keep this
         data for 12 months unless you become a client. You can request access, correction or
         deletion, or withdraw consent, at any time by writing to{" "}
@@ -34,7 +34,7 @@ export default function ConsentBlock({
             required
           />
           <span className={styles.labelSpan}>
-            I agree to RS Consulting contacting me about my enquiry.{" "}
+            I agree to RSC TechAsist contacting me about my enquiry.{" "}
             <span className={styles.requiredMark}>(required)</span>
           </span>
         </label>

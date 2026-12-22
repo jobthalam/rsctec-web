@@ -102,13 +102,13 @@ export default function AOSProvider({ children }) {
           className={`${styles.preloader} ${!isLoading ? styles.hide : ""}`}
           role="status"
           aria-live="polite"
-          aria-label="Loading RS Consulting"
+          aria-label="Loading RSC TechAsist"
         >
           <div className={styles.loaderWrapper}>
             <div className={styles.spinner} aria-hidden="true" />
             <Image
               src="/logo/logo-shield.png"
-              alt="RS Consulting"
+              alt="RSC TechAsist"
               width={48}
               height={62}
               priority

@@ -1,5 +1,5 @@
 // ====================================================
-// RS Consulting — Solutions & Technology Ecosystem Data
+// RSC TechAsist — Solutions & Technology Ecosystem Data
 // Exact Source: https://www.rsctec.com/solutions & Vetted Specs
 // ====================================================
 

@@ -36,7 +36,7 @@ export default function AdvisoryPillars() {
                 >
                   <Image
                     src="/images/cyberguard/blog-img9.jpg"
-                    alt="RS Consulting Advisory & Security Operations"
+                    alt="RSC TechAsist Advisory & Security Operations"
                     width={460}
                     height={340}
                     className={styles.stackImg}

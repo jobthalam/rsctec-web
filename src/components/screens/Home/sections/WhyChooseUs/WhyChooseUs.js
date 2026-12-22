@@ -48,7 +48,7 @@ export default function WhyChooseUs() {
     <section className={styles.section}>
       <Container className={styles.container}>
         <SectionHeader
-          subtitle="WHY RS CONSULTING"
+          subtitle="WHY RSC TECHASIST"
           title="Security-Led, Not Paperwork-Led Cyber Defense"
           description="We implement the technical controls that regulations call for, not just the documentation."
           variant="dark"

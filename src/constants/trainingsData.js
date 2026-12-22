@@ -87,7 +87,7 @@ export const DPDPA_COURSES = [
         label: "Certification",
         htmlContent: `
           <h3>Certificate of Completion &amp; Compliance Attestation</h3>
-          <p>Participants who complete the training and pass the post-session assessment receive an official <strong>RS Consulting DPDPA Employee Awareness Certificate</strong>, providing auditable proof of workforce privacy sensitization.</p>
+          <p>Participants who complete the training and pass the post-session assessment receive an official <strong>RSC TechAsist DPDPA Employee Awareness Certificate</strong>, providing auditable proof of workforce privacy sensitization.</p>
           <ul>
             <li>Demonstrates organizational commitment to DPDPA reasonable security safeguards.</li>
             <li>Provides HR and Compliance teams with verifiable completion logs for audits.</li>
@@ -153,7 +153,7 @@ export const DPDPA_COURSES = [
         htmlContent: `
           <h3>Executive Governance in the DPDP Act Era</h3>
           <p>The DPDP Act places direct liability on the Data Fiduciary—regardless of whether a failure occurs internally or at a third-party Data Processor. Furthermore, failure to maintain "reasonable security safeguards" carries the highest statutory penalty tier of up to ₹250 crore.</p>
-          <p>RS Consulting's leadership session bridges legal requirements and security engineering realities, enabling executives to ask the right questions, allocate resources effectively, and govern enterprise compliance with confidence.</p>
+          <p>RSC TechAsist's leadership session bridges legal requirements and security engineering realities, enabling executives to ask the right questions, allocate resources effectively, and govern enterprise compliance with confidence.</p>
           <h3>Benefits</h3>
           <ul>
             <li>Clarifies board and executive exposure under Section 8 and Section 33 of the DPDP Act.</li>
@@ -196,10 +196,10 @@ export const DPDPA_COURSES = [
         label: "Certification",
         htmlContent: `
           <h3>Executive Briefing Credential</h3>
-          <p>Participating executives receive an <strong>RS Consulting Executive DPDPA Governance Attestation</strong>, documenting board and leadership sensitization for corporate governance and regulatory audit records.</p>
+          <p>Participating executives receive an <strong>RSC TechAsist Executive DPDPA Governance Attestation</strong>, documenting board and leadership sensitization for corporate governance and regulatory audit records.</p>
           <ul>
             <li>Demonstrates proactive board-level oversight and due diligence.</li>
-            <li>Includes the RS Consulting Executive DPDPA Readiness Checklist &amp; Board Briefing Deck.</li>
+            <li>Includes the RSC TechAsist Executive DPDPA Readiness Checklist &amp; Board Briefing Deck.</li>
           </ul>
         `,
       },
@@ -210,7 +210,7 @@ export const DPDPA_COURSES = [
           <h3>Interactive Tabletop &amp; Executive Review</h3>
           <ul>
             <li>Interactive 30-minute boardroom breach &amp; regulatory inquiry tabletop simulation.</li>
-            <li>Live Q&amp;A and custom roadmap review with RS Consulting senior advisory partners.</li>
+            <li>Live Q&amp;A and custom roadmap review with RSC TechAsist senior advisory partners.</li>
           </ul>
         `,
       },
@@ -321,7 +321,7 @@ export const DPDPA_COURSES = [
         label: "Certification",
         htmlContent: `
           <h3>Certification Benefits</h3>
-          <p>Graduates of this program receive the <strong>RS Consulting Certified DPDPA Practitioner Credential</strong>, validating hands-on proficiency in privacy programme implementation and technical safeguard alignment.</p>
+          <p>Graduates of this program receive the <strong>RSC TechAsist Certified DPDPA Practitioner Credential</strong>, validating hands-on proficiency in privacy programme implementation and technical safeguard alignment.</p>
           <ul>
             <li>Demonstrates advanced practical knowledge of the DPDP Act, 2023 and ISO 27701 controls.</li>
             <li>Enhances professional credibility with executive leadership, clients, and auditors.</li>
@@ -337,7 +337,7 @@ export const DPDPA_COURSES = [
           <ul>
             <li>Written &amp; scenario-based practitioner examination covering all 7 modules.</li>
             <li>Hands-on case study submission: Data Mapping, DPIA &amp; Breach Notification drafting.</li>
-            <li>Review and evaluation by RS Consulting senior privacy &amp; security assessors.</li>
+            <li>Review and evaluation by RSC TechAsist senior privacy &amp; security assessors.</li>
           </ul>
         `,
       },
@@ -624,7 +624,7 @@ export function getCourseBySlug(slug) {
         htmlContent: `
           <h3>About This Program</h3>
           <p>${fromCatalog.desc}</p>
-          <p>Led by senior RS Consulting practitioners with over four decades of collective field leadership across banking, fintech, and enterprise environments, this curriculum focuses on practical execution rather than theoretical checklists.</p>
+          <p>Led by senior RSC TechAsist practitioners with over four decades of collective field leadership across banking, fintech, and enterprise environments, this curriculum focuses on practical execution rather than theoretical checklists.</p>
           <h3>Benefits</h3>
           <ul>
             <li>Hands-on instruction guided by active cybersecurity and compliance consultants.</li>
@@ -659,7 +659,7 @@ export function getCourseBySlug(slug) {
         label: "Certification",
         htmlContent: `
           <h3>Certification Benefits</h3>
-          <p>Participants who successfully complete the course and assessment receive an official <strong>RS Consulting Professional Certification</strong>.</p>
+          <p>Participants who successfully complete the course and assessment receive an official <strong>RSC TechAsist Professional Certification</strong>.</p>
           <ul>
             <li>Validates applied technical and governance competency.</li>
             <li>Enhances professional credibility with employers, clients, and auditors.</li>
@@ -673,7 +673,7 @@ export function getCourseBySlug(slug) {
           <h3>Assessment &amp; Evaluation</h3>
           <ul>
             <li>Comprehensive written and practical scenario examination.</li>
-            <li>Hands-on lab or case-study evaluation by RS Consulting assessors.</li>
+            <li>Hands-on lab or case-study evaluation by RSC TechAsist assessors.</li>
           </ul>
         `,
       },

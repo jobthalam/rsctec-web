@@ -18,7 +18,7 @@ export default function SuccessState({
       <h3>Thank You, {fullName || "Valued Client"}!</h3>
       <p>
         Your inquiry regarding <strong>{interest || "Consultation"}</strong> has
-        been received by RS Consulting. A lead security advisor will reach out to
+        been received by RSC TechAsist. A lead security advisor will reach out to
         you at <strong>{email}</strong> shortly.
       </p>
       <div className={styles.actions}>

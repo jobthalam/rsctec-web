@@ -10,7 +10,7 @@ import { buildAdminTrainings } from "@/constants/adminData";
 export const revalidate = 0;
 
 export const metadata = {
-  title: "Trainings & Certifications | RS Consulting — Cybersecurity & DPDPA",
+  title: "Trainings & Certifications | RSC TechAsist — Cybersecurity & DPDPA",
   description:
     "Explore accredited corporate cybersecurity bootcamps, VAPT masterclasses, SOC analyst training, ISO 27001 lead auditor prep, and certified DPDPA compliance courses.",
 };

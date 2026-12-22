@@ -51,10 +51,10 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const course = await fetchCourse(slug);
   if (!course) {
-    return { title: "Training Not Found | RS Consulting" };
+    return { title: "Training Not Found | RSC TechAsist" };
   }
   return {
-    title: `${course.title} | Trainings & Certifications | RS Consulting`,
+    title: `${course.title} | Trainings & Certifications | RSC TechAsist`,
     description: course.outcome || course.desc,
   };
 }

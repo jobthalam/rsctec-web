@@ -1,5 +1,5 @@
 // ====================================================
-// RS Consulting — DPDPA Unified Exports
+// RSC TechAsist — DPDPA Unified Exports
 // ====================================================
 
 export {

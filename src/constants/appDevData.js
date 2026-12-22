@@ -1,9 +1,9 @@
 // ====================================================
-// RS Consulting — Application & Web Development Data (/services/application-web-development)
+// RSC TechAsist — Application & Web Development Data (/services/application-web-development)
 // ====================================================
 
 export const APP_DEV_SEO = {
-  title: "Application & Web Development | RS Consulting",
+  title: "Application & Web Development | RSC TechAsist",
   description:
     "We turn your ideas into high-performing digital products—from enterprise web platforms to bespoke mobile and business applications—with security and compliance built in from day one.",
 };

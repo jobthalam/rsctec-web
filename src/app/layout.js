@@ -20,16 +20,16 @@ const siteUrl =
     : "http://localhost:3000");
 
 export const metadata = {
-  title: "RS Consulting | Information Security, Cyber Risk & DPDPA Compliance",
+  title: "RSC TechAsist | Information Security, Cyber Risk & DPDPA Compliance",
   description:
     "Pure play Information Security, Cyber Risk Management consulting & DPDPA compliance company delivering ingenious perspectives to enterprise cyber resilience.",
   metadataBase: new URL(siteUrl),
   openGraph: {
-    title: "RS Consulting | Cybersecurity & DPDPA Compliance",
+    title: "RSC TechAsist | Cybersecurity & DPDPA Compliance",
     description:
       "Security-led DPDP Act, 2023 compliance, vulnerability management, cloud security, and managed security services.",
     url: siteUrl,
-    siteName: "RS Consulting",
+    siteName: "RSC TechAsist",
     locale: "en_IN",
     type: "website",
     images: [
@@ -38,13 +38,13 @@ export const metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "RS Consulting - Information Security, Risk Management & Cloud Services",
+        alt: "RSC TechAsist - Information Security, Risk Management & Cloud Services",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RS Consulting | Cybersecurity & DPDPA Compliance",
+    title: "RSC TechAsist | Cybersecurity & DPDPA Compliance",
     description:
       "Security-led DPDP Act, 2023 compliance, vulnerability management, cloud security, and managed security services.",
     images: ["https://rsctec.vercel.app/og-image.jpg"],

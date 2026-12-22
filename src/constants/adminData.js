@@ -1,5 +1,5 @@
 // ====================================================
-// RS Consulting — Admin Dashboard Constants & Datasets
+// RSC TechAsist — Admin Dashboard Constants & Datasets
 // ====================================================
 
 export const ADMIN_MENU_GROUPS = [

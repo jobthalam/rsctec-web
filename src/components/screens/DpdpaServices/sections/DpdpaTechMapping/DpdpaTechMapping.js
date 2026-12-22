@@ -12,7 +12,7 @@ export default function DpdpaTechMapping() {
         <SectionHeader
           subtitle="TECHNOLOGY INTEGRATION"
           title="DPDPA Obligations, Solved with Security Technology"
-          description="This is where RS Consulting is different. We map each statutory obligation directly to proven solutions from our global partners and implement them for you."
+          description="This is where RSC TechAsist is different. We map each statutory obligation directly to proven solutions from our global partners and implement them for you."
           variant="light"
           alignment="center"
         />
