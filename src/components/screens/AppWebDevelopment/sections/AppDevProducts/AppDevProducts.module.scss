@@ -1,5 +1,5 @@
 .section {
-  background-color: $foreground-light;
+  background-color: $light-background;
   padding: $space-xxxl 0;
   position: relative;
   overflow: hidden;
@@ -21,78 +21,8 @@
   margin-bottom: $space-xxl;
 }
 
-.rowsWrap {
+.cardsStack {
   display: flex;
   flex-direction: column;
-  border-top: 1px solid $border-light;
-}
-
-.row {
-  display: flex;
-  align-items: center;
-  padding: $space-xl $space-md;
-  border-bottom: 1px solid $border-light;
-  border-left: 3px solid transparent;
-  transition:
-    background-color $transition-default,
-    border-left-color $transition-default,
-    padding-left $transition-default;
-
-  @include respond-above(lg) {
-    padding: $space-xl $space-lg;
-  }
-
-  &:hover {
-    background-color: $light-background;
-    border-left-color: $primary;
-
-    @include respond-above(lg) {
-      padding-left: $space-xl;
-    }
-
-    .indexNum {
-      color: $primary;
-    }
-  }
-}
-
-.identityCol {
-  display: flex;
-  align-items: center;
-  gap: $space-lg;
-}
-
-.indexNum {
-  font-family: var(--font-secondary), sans-serif;
-  font-size: $text-2xl;
-  font-weight: 800;
-  color: rgba($foreground, 0.25);
-  line-height: 1;
-  min-width: 38px;
-  transition: color $transition-default;
-}
-
-.iconBox {
-  @include flexCenter;
-  width: 48px;
-  height: 48px;
-  border-radius: $radius-lg;
-  background-image: $gradient-primary;
-  color: $foreground-light;
-  font-size: $text-lg;
-  flex-shrink: 0;
-  box-shadow: $shadow-sm;
-}
-
-.rowTitle {
-  font-family: var(--font-secondary), sans-serif;
-  font-size: $text-xl;
-  font-weight: 700;
-  color: $foreground;
-  margin: 0;
-  line-height: 1.3;
-
-  @include respond-above(md) {
-    font-size: $text-2xl;
-  }
+  gap: $space-xxxl;
 }

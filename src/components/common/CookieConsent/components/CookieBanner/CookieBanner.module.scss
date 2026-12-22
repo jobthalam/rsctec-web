@@ -1,0 +1,195 @@
+.bannerWrapper {
+  position: fixed;
+  left: 50%;
+  bottom: $space-md;
+  transform: translateX(-50%);
+  width: calc(100% - #{$space-lg});
+  max-width: 1080px;
+  z-index: 950;
+  animation: bannerSlideUp $transition-default forwards;
+
+  @include respond-above(md) {
+    bottom: $space-lg;
+    width: calc(100% - #{$space-xxl});
+  }
+}
+
+.bannerCard {
+  background-color: $dark-background;
+  border: 1px solid $border;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-xl;
+  padding: $space-lg;
+
+  @include respond-above(md) {
+    padding: $space-lg $space-xl;
+  }
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-md;
+}
+
+.iconBox {
+  @include flexCenter;
+  width: $space-xxl;
+  height: $space-xxl;
+  border-radius: $radius-lg;
+  background-color: rgba($primary, 0.16);
+  border: 1px solid rgba($primary, 0.35);
+  color: $accent;
+  flex-shrink: 0;
+}
+
+.copyBlock {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.title {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-lg;
+  font-weight: 700;
+  color: $foreground-light;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.description {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  color: rgba($foreground-light, 0.8);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-md;
+  margin-top: $space-md;
+
+  @include respond-above(md) {
+    padding-left: calc(#{$space-xxl} + #{$space-md});
+  }
+}
+
+.acceptBtn {
+  @include flexCenter;
+  padding: $space-sm $space-lg;
+  border-radius: $radius-full;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  border: 1px solid rgba($foreground-light, 0.85);
+  box-shadow: 0 0 0 $space-xs rgba($primary, 0.35);
+  transition:
+    opacity $transition-fast,
+    transform $transition-fast,
+    box-shadow $transition-fast;
+
+  &:hover {
+    opacity: 0.94;
+    transform: translateY(-1px);
+    box-shadow: $shadow-glow;
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 $space-xs rgba($accent, 0.55);
+  }
+}
+
+.rejectBtn {
+  @include flexCenter;
+  padding: $space-sm $space-lg;
+  border-radius: $radius-full;
+  background-color: transparent;
+  color: $foreground-light;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  border: 1px solid $border;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast;
+
+  &:hover {
+    background-color: rgba($foreground-light, 0.08);
+    border-color: rgba($foreground-light, 0.35);
+  }
+
+  &:focus-visible {
+    outline: none;
+    border-color: $accent;
+  }
+}
+
+.textActionBtn {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  color: $foreground-light;
+  text-decoration: underline;
+  text-underline-offset: $space-xs;
+  padding: $space-xs $space-xs;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $accent;
+  }
+
+  &:focus-visible {
+    outline: none;
+    color: $accent;
+  }
+}
+
+.footerRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-sm;
+  margin-top: $space-lg;
+}
+
+.footerLink {
+  font-size: $text-xs;
+  color: rgba($foreground-light, 0.78);
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $foreground-light;
+    text-decoration: underline;
+  }
+}
+
+.complianceLink {
+  font-size: $text-xs;
+  color: rgba($foreground-light, 0.78);
+  text-decoration: underline;
+  text-underline-offset: $space-xs;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $accent;
+  }
+}
+
+@keyframes bannerSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, $space-md);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}

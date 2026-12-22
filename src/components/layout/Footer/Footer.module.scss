@@ -181,6 +181,7 @@
 }
 
 .legalLink {
+  font-size: inherit;
   color: $text-muted;
   transition: color $transition-fast;
   &:hover {

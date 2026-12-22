@@ -1,0 +1,381 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: $foreground-light;
+  border: 1px solid $border-light;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-lg;
+  overflow: hidden;
+  transition: box-shadow $transition-default;
+
+  &:hover {
+    box-shadow: $shadow-xl;
+  }
+}
+
+.heroBanner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-xl;
+  align-items: center;
+  padding: $space-xl $space-lg;
+  background-image: linear-gradient(
+    135deg,
+    $dark-background 0%,
+    $surface-dark 55%,
+    $surface-dark-highlight 100%
+  );
+  color: $foreground-light;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      circle at top right,
+      rgba($accent, 0.2),
+      transparent 55%
+    );
+    pointer-events: none;
+  }
+
+  @include respond-above(md) {
+    padding: $space-xxl;
+  }
+
+  @include respond-above(lg) {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: $space-xxl;
+  }
+
+  &.reversed {
+    @include respond-above(lg) {
+      grid-template-columns: 0.95fr 1.05fr;
+
+      .heroMedia {
+        order: -1;
+      }
+    }
+  }
+}
+
+.heroContent {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+}
+
+.iconBox {
+  @include flexCenter;
+  width: 52px;
+  height: 52px;
+  border-radius: $radius-lg;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  font-size: $text-lg;
+  flex-shrink: 0;
+  box-shadow: $shadow-glow;
+}
+
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: $space-sm;
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-2xl;
+  font-weight: 800;
+  color: $foreground-light;
+  margin: 0;
+  line-height: 1.25;
+
+  @include respond-above(md) {
+    font-size: $text-3xl;
+  }
+}
+
+.indexText {
+  color: $accent;
+}
+
+.divider {
+  color: rgba($foreground-light, 0.3);
+  font-weight: 400;
+}
+
+.summary {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-lg;
+  line-height: 1.65;
+  color: rgba($foreground-light, 0.9);
+  margin: 0;
+}
+
+.tagline {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-base;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgba($foreground-light, 0.78);
+  margin: 0;
+}
+
+.heroAction {
+  margin-top: $space-xs;
+}
+
+.heroMedia {
+  position: relative;
+}
+
+.imageFrame {
+  position: relative;
+  border-radius: $radius-xl;
+  overflow: hidden;
+  border: 1px solid rgba($foreground-light, 0.16);
+  box-shadow: $shadow-xl;
+  background-color: $surface-dark;
+}
+
+.productImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.detailsBody {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xxl;
+  padding: $space-xl $space-lg;
+
+  @include respond-above(md) {
+    padding: $space-xxl;
+  }
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: $space-lg;
+}
+
+.blockHeader {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+}
+
+.blockIcon {
+  @include flexCenter;
+  width: 34px;
+  height: 34px;
+  border-radius: $radius-md;
+  background-color: rgba($primary, 0.12);
+  color: $primary;
+  font-size: $text-sm;
+  flex-shrink: 0;
+}
+
+.blockHeading {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-xl;
+  font-weight: 700;
+  color: $foreground;
+  margin: 0;
+}
+
+.problemsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-md;
+
+  @include respond-above(lg) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: $space-lg;
+  }
+}
+
+.problemTile {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+  padding: $space-lg;
+  background-color: $light-background;
+  border: 1px solid $border-light;
+  border-radius: $radius-lg;
+  transition:
+    box-shadow $transition-fast,
+    border-color $transition-fast;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    border-color: rgba($primary, 0.35);
+  }
+}
+
+.problemIcon {
+  font-size: $text-base;
+  color: $primary;
+  line-height: 1;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-md;
+
+  @include respond-above(md) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: $space-lg;
+  }
+}
+
+.featureTile {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-md;
+  padding: $space-lg;
+  background-color: $foreground-light;
+  border: 1px solid $border-light;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  transition:
+    box-shadow $transition-fast,
+    border-color $transition-fast;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    border-color: rgba($primary, 0.4);
+  }
+}
+
+.featureCheck {
+  @include flexCenter;
+  width: 34px;
+  height: 34px;
+  border-radius: $radius-md;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  font-size: $text-xs;
+  flex-shrink: 0;
+  margin-top: $space-xs;
+}
+
+.featureContent {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.tileLabel {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-base;
+  font-weight: 700;
+  color: $foreground;
+  line-height: 1.4;
+}
+
+.tileText {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  line-height: 1.65;
+  color: rgba($foreground, 0.78);
+  margin: 0;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-lg;
+  align-items: stretch;
+
+  @include respond-above(lg) {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+.audienceBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: $space-md;
+  padding: $space-xl;
+  background-color: rgba($primary, 0.05);
+  border: 1px solid rgba($primary, 0.18);
+  border-radius: $radius-lg;
+}
+
+.audienceText {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-base;
+  line-height: 1.7;
+  color: rgba($foreground, 0.85);
+  margin: 0;
+
+  strong {
+    color: $foreground;
+    font-weight: 700;
+  }
+}
+
+.nextStepsBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: $space-lg;
+  padding: $space-xl;
+  border-radius: $radius-lg;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  box-shadow: $shadow-glow;
+
+  @include respond-above(md) {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.nextStepsContent {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.nextStepsLabel {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  color: rgba($foreground-light, 0.85);
+}
+
+.nextStepsTitle {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-xl;
+  font-weight: 800;
+  color: $foreground-light;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.nextStepsText {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  line-height: 1.65;
+  color: rgba($foreground-light, 0.9);
+  margin: 0;
+}
+
+.nextStepsAction {
+  flex-shrink: 0;
+}

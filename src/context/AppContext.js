@@ -25,6 +25,9 @@ const AppContext = createContext({
   trainingModal: { isOpen: false, courseTitle: "" },
   openTrainingModal: () => {},
   closeTrainingModal: () => {},
+  cookieModalView: null,
+  openCookiePreferences: () => {},
+  closeCookiePreferences: () => {},
 });
 
 export function AppProvider({ children }) {
@@ -44,6 +47,7 @@ export function AppProvider({ children }) {
     isOpen: false,
     courseTitle: "",
   });
+  const [cookieModalView, setCookieModalView] = useState(null);
 
   const setVideoLoaded = useCallback((loaded = true) => {
     setIsVideoLoaded(loaded);
@@ -135,6 +139,14 @@ export function AppProvider({ children }) {
     setTrainingModal({ isOpen: false, courseTitle: "" });
   }, []);
 
+  const openCookiePreferences = useCallback((view = "preferences") => {
+    setCookieModalView(view === "parental" ? "parental" : "preferences");
+  }, []);
+
+  const closeCookiePreferences = useCallback(() => {
+    setCookieModalView(null);
+  }, []);
+
   return (
     <AppContext.Provider
       value={{
@@ -152,6 +164,9 @@ export function AppProvider({ children }) {
         trainingModal,
         openTrainingModal,
         closeTrainingModal,
+        cookieModalView,
+        openCookiePreferences,
+        closeCookiePreferences,
       }}
     >
       {children}

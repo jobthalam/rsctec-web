@@ -118,19 +118,167 @@ export const APP_DEV_WHY_US = {
 };
 
 export const APP_DEV_PRODUCTS = {
-  title: "Existing Projects Done (own products)",
+  title: "Our In-House Products",
+  description:
+    "Enterprise-grade software engineered, launched, and maintained by our team.",
+  consultationLabel: "Request a Consultation",
+  problemsHeading: "Key Problems Solved",
+  featuresHeading: "Core Features",
+  whoHeading: "Who It's For",
+  nextStepsHeading: "Next Steps",
+  contactLabel: "Contact Our Team",
   items: [
     {
+      num: "01",
       title: "Maphy Asset Management",
+      summary:
+        "Centralized tracking and lifecycle management for physical and digital company assets.",
       icon: "fas fa-cubes",
+      image: "/images/products/maphy-asset-management.jpg",
+      tagline:
+        "Complete visibility and lifecycle control over your physical and digital assets.",
+      keyProblemsSolved: [
+        {
+          label: "Stop Spreadsheet Chaos:",
+          text: "Replace manual tracking with a single, centralized asset database.",
+        },
+        {
+          label: "Prevent Unplanned Downtime:",
+          text: "Stay ahead of equipment failures with automated maintenance reminders.",
+        },
+        {
+          label: "Eliminate Lost Inventory:",
+          text: "Know exactly who has which asset and where it is located in real time.",
+        },
+      ],
+      coreFeatures: [
+        {
+          label: "Real-Time Asset Tracking:",
+          text: "Monitor hardware, software licenses, and equipment from procurement to retirement.",
+        },
+        {
+          label: "Automated Lifecycle Alerts:",
+          text: "Receive instant notifications before warranties, leases, or compliance certificates expire.",
+        },
+        {
+          label: "Role-Based Access Control:",
+          text: "Protect sensitive inventory data with enterprise-grade user permissions.",
+        },
+        {
+          label: "One-Click Audit Reports:",
+          text: "Generate instant depreciation, utilization, and compliance reports for finance and IT teams.",
+        },
+      ],
+      whoItsFor: {
+        prefix: "Built for ",
+        highlight:
+          "IT Operations, Facilities Management, Healthcare, and Manufacturing",
+        suffix: " teams managing high-value equipment.",
+      },
+      nextStepsTitle: "Ready to streamline your asset tracking?",
+      nextStepsText:
+        "Speak with our solutions team to see how Maphy reduces operational overhead and keeps your inventory audit-ready.",
     },
     {
+      num: "02",
       title: "VritiFX File Transfer Management",
+      summary:
+        "High-speed, encrypted file transfers built for strict enterprise security and compliance.",
       icon: "fas fa-exchange-alt",
+      image: "/images/products/vritifx-file-transfer.jpg",
+      tagline:
+        "High-speed, encrypted enterprise file transfers built for strict security and compliance.",
+      keyProblemsSolved: [
+        {
+          label: "Eliminate Security Gaps:",
+          text: "Replace risky email attachments and unmonitored file sharing with end-to-end encryption.",
+        },
+        {
+          label: "End Slow Transfers:",
+          text: "Move massive datasets across global teams and partners without bottlenecks.",
+        },
+        {
+          label: "Simplify Compliance Audits:",
+          text: "Maintain complete visibility with automated logs of every file sent and received.",
+        },
+      ],
+      coreFeatures: [
+        {
+          label: "End-to-End Encryption:",
+          text: "Protect data in transit and at rest using enterprise-grade security protocols.",
+        },
+        {
+          label: "Automated Transfer Workflows:",
+          text: "Schedule recurring file transfers and integrate directly with your existing servers.",
+        },
+        {
+          label: "Detailed Audit Trails:",
+          text: "Track every user action, timestamp, and file status to meet strict regulatory standards.",
+        },
+        {
+          label: "High-Speed Large File Support:",
+          text: "Transfer multi-gigabyte files reliably with automatic resume on network drops.",
+        },
+      ],
+      whoItsFor: {
+        prefix: "Designed for ",
+        highlight: "Banking & Finance, Healthcare, Legal, and Enterprise IT",
+        suffix: " teams handling sensitive or regulated data.",
+      },
+      nextStepsTitle: "Ready to secure your enterprise file transfers?",
+      nextStepsText:
+        "Speak with our solutions architects to discuss your compliance needs and deployment options.",
     },
     {
+      num: "03",
       title: "Project Management",
+      summary:
+        "End-to-end task tracking and workflow automation to keep teams on schedule.",
       icon: "fas fa-tasks",
+      image: "/images/products/project-management.jpg",
+      tagline:
+        "End-to-end task tracking and workflow automation to keep cross-functional teams on schedule.",
+      keyProblemsSolved: [
+        {
+          label: "Remove Status Blind Spots:",
+          text: "Get instant visibility into project progress without endless status meetings.",
+        },
+        {
+          label: "Prevent Missed Deadlines:",
+          text: "Identify bottlenecks early with clear task dependencies and workload tracking.",
+        },
+        {
+          label: "Centralize Team Collaboration:",
+          text: "Keep files, feedback, and deadlines connected in one workspace.",
+        },
+      ],
+      coreFeatures: [
+        {
+          label: "Custom Workflow Boards:",
+          text: "Track tasks visually using Kanban boards, timelines, and structured milestone lists.",
+        },
+        {
+          label: "Automated Task Routing:",
+          text: "Eliminate repetitive manual updates with rule-based status changes and alerts.",
+        },
+        {
+          label: "Resource & Workload Views:",
+          text: "Balance team capacity and spot overloaded members before delays happen.",
+        },
+        {
+          label: "Enterprise Permissions:",
+          text: "Control project visibility across internal departments and external stakeholders.",
+        },
+      ],
+      whoItsFor: {
+        prefix: "Ideal for ",
+        highlight:
+          "Software Development, Operations, Agencies, and Enterprise Delivery",
+        suffix: " teams managing complex projects.",
+      },
+      nextStepsTitle: "Ready to deliver projects faster and on budget?",
+      nextStepsText:
+        "Speak with our specialists to explore how our platform brings clarity and accountability to your daily workflows.",
     },
   ],
 };

@@ -8,6 +8,7 @@ import FloatingActions from "@/components/layout/FloatingActions/FloatingActions
 import AOSProvider from "@/components/layout/AOSProvider/AOSProvider";
 import EnquiryModal from "@/components/common/EnquiryModal/EnquiryModal";
 import TrainingEnquiryModal from "@/components/common/TrainingEnquiryModal/TrainingEnquiryModal";
+import CookieConsent from "@/components/common/CookieConsent/CookieConsent";
 import { AppProvider } from "@/context/AppContext";
 import { FONT_VARIABLES } from "@/styles/fonts";
 
@@ -62,6 +63,7 @@ export default function RootLayout({ children }) {
             <FloatingActions />
             <EnquiryModal />
             <TrainingEnquiryModal />
+            <CookieConsent />
           </AOSProvider>
         </AppProvider>
       </body>

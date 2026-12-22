@@ -1,0 +1,78 @@
+.categoryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-md;
+  padding: $space-md $space-lg;
+  border-radius: $radius-lg;
+  border: 1px solid $border-light;
+  background-color: rgba($light-background, 0.45);
+  transition: border-color $transition-fast;
+
+  &:hover {
+    border-color: rgba($primary, 0.35);
+  }
+}
+
+.categoryInfo {
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+  min-width: 0;
+}
+
+.dot {
+  width: $space-sm;
+  height: $space-sm;
+  border-radius: $radius-full;
+  flex-shrink: 0;
+}
+
+.necessary {
+  background-color: $primary;
+}
+
+.analytics {
+  background-color: $accent;
+}
+
+.marketing {
+  background-color: $secondary;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.categoryTitle {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  color: $foreground;
+  line-height: 1.25;
+}
+
+.categoryDesc {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  color: rgba($foreground, 0.68);
+  line-height: 1.4;
+}
+
+.alwaysOnBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-xs $space-md;
+  border-radius: $radius-full;
+  background-color: rgba($primary, 0.12);
+  border: 1px solid rgba($primary, 0.25);
+  color: $primary;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-xs;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

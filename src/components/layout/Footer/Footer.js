@@ -6,6 +6,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Container from "@/components/ui/Container/Container";
 import styles from "./Footer.module.scss";
+import { useApp } from "@/context/AppContext";
 import {
   COMPANY_INFO,
   FOOTER_SERVICES_LINKS,
@@ -15,6 +16,7 @@ import {
 
 export default function Footer() {
   const pathname = usePathname();
+  const { openCookiePreferences } = useApp();
 
   if (pathname?.startsWith("/admin")) {
     return null;
@@ -128,6 +130,15 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li className={styles.legalItem}>
+              <button
+                type="button"
+                onClick={() => openCookiePreferences("preferences")}
+                className={styles.legalLink}
+              >
+                Cookie Preferences
+              </button>
+            </li>
           </ul>
         </div>
       </Container>

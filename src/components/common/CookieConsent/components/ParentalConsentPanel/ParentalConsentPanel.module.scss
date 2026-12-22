@@ -1,0 +1,84 @@
+.consentCard {
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  padding: $space-md $space-lg;
+  border-radius: $radius-lg;
+  border: 1px solid $border-light;
+  background-color: rgba($light-background, 0.45);
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-md;
+}
+
+.infoText {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.toggleTitle {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  color: $foreground;
+  line-height: 1.3;
+}
+
+.toggleDesc {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  color: rgba($foreground, 0.68);
+  line-height: 1.45;
+}
+
+.emailField {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+  padding-top: $space-md;
+  border-top: 1px solid $border-light;
+}
+
+.emailLabel {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-xs;
+  font-weight: 700;
+  color: $foreground;
+}
+
+.emailInput {
+  width: 100%;
+  padding: $space-sm $space-md;
+  border-radius: $radius-md;
+  border: 1px solid $border-light;
+  background-color: $foreground-light;
+  color: $foreground;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  transition:
+    border-color $transition-fast,
+    box-shadow $transition-fast;
+
+  &::placeholder {
+    color: rgba($foreground, 0.45);
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $primary;
+    box-shadow: 0 0 0 $space-xs rgba($primary, 0.14);
+  }
+}
+
+.helperNote {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-xs;
+  color: rgba($foreground, 0.68);
+  margin: $space-xs 0 0 0;
+  line-height: 1.5;
+}

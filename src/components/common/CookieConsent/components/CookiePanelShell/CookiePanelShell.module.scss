@@ -1,0 +1,176 @@
+.card {
+  width: 100%;
+  max-width: 960px;
+  border-radius: $radius-xl;
+  overflow: hidden;
+  background-color: $foreground-light;
+  border: 1px solid $border;
+  box-shadow: $shadow-xl;
+  animation: panelSlideUp $transition-fast forwards;
+}
+
+.header {
+  background-color: $dark-background;
+  padding: $space-lg;
+
+  @include respond-above(md) {
+    padding: $space-lg $space-xl;
+  }
+}
+
+.title {
+  font-family: var(--font-secondary), sans-serif;
+  font-size: $text-xl;
+  font-weight: 700;
+  color: $foreground-light;
+  margin: 0 0 $space-xs 0;
+  line-height: 1.3;
+}
+
+.subtitle {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  color: rgba($foreground-light, 0.8);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.body {
+  background-color: $foreground-light;
+  padding: $space-lg;
+
+  @include respond-above(md) {
+    padding: $space-lg $space-xl;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: $space-sm;
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: $space-md;
+  margin-top: $space-xl;
+}
+
+.backBtn {
+  @include flexCenter;
+  padding: $space-sm $space-md;
+  border-radius: $radius-lg;
+  border: 1px solid $border-light;
+  background-color: $foreground-light;
+  color: $foreground;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast;
+
+  &:hover {
+    background-color: $light-background;
+    border-color: rgba($foreground, 0.25);
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 $space-xs rgba($primary, 0.25);
+  }
+}
+
+.secondaryLinkBtn {
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  color: $foreground;
+  text-decoration: underline;
+  text-underline-offset: $space-xs;
+  padding: $space-xs $space-xs;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+    color: $primary;
+  }
+}
+
+.saveBtn {
+  @include flexCenter;
+  padding: $space-sm $space-lg;
+  border-radius: $radius-full;
+  background-image: $gradient-primary;
+  color: $foreground-light;
+  font-family: var(--font-primary), sans-serif;
+  font-size: $text-sm;
+  font-weight: 700;
+  box-shadow: $shadow-md;
+  transition:
+    opacity $transition-fast,
+    transform $transition-fast,
+    box-shadow $transition-fast;
+
+  &:hover {
+    opacity: 0.94;
+    transform: translateY(-1px);
+    box-shadow: $shadow-glow;
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 $space-xs rgba($primary, 0.35);
+  }
+}
+
+.footerRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-sm;
+  margin-top: $space-lg;
+}
+
+.privacyLink {
+  font-size: $text-xs;
+  color: rgba($foreground, 0.72);
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $primary;
+    text-decoration: underline;
+  }
+}
+
+.complianceLink {
+  font-size: $text-xs;
+  font-weight: 600;
+  color: $primary;
+  text-decoration: underline;
+  text-underline-offset: $space-xs;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $primary-hover;
+  }
+}
+
+@keyframes panelSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY($space-md);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

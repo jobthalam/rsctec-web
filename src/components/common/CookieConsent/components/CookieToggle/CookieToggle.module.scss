@@ -1,0 +1,46 @@
+.toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: $space-xxl;
+  height: $space-lg;
+  padding: $space-xs;
+  border-radius: $radius-full;
+  background-color: rgba($foreground, 0.22);
+  border: 1px solid rgba($foreground, 0.15);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    box-shadow $transition-fast;
+
+  &:hover {
+    border-color: $primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 $space-xs rgba($primary, 0.25);
+    border-color: $primary;
+  }
+}
+
+.checked {
+  background-color: $primary;
+  border-color: $primary;
+  box-shadow: $shadow-glow;
+
+  .thumb {
+    transform: translateX($space-lg);
+  }
+}
+
+.thumb {
+  width: $space-md;
+  height: $space-md;
+  border-radius: $radius-full;
+  background-color: $foreground-light;
+  box-shadow: $shadow-sm;
+  transition: transform $transition-fast;
+}
