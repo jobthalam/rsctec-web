@@ -2,7 +2,7 @@ export const COOKIE_CONSENT_STORAGE_KEY = "rsc_cookie_consent";
 export const COOKIE_CONSENT_COOKIE_NAME = "rsc_cookie_consent";
 export const COOKIE_CONSENT_MAX_AGE_SECONDS = 60 * 60 * 24 * 180;
 export const COOKIE_CONSENT_EVENT = "rsc:cookie-consent-updated";
-export const COOKIE_BANNER_DELAY_MS = 10000;
+export const COOKIE_BANNER_DELAY_MS = 5000;
 
 export const DEFAULT_COOKIE_PREFERENCES = {
   necessary: true,
